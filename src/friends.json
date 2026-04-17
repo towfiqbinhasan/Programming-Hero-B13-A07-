@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "David Kim",
+    "picture": "https://i.pravatar.cc/150?u=1",
+    "email": "david.kim@example.com",
+    "days_since_contact": 5,
+    "status": "almost due",
+    "tags": ["work", "tech"],
+    "bio": "Senior Developer at AIUB. Great mentor for React.",
+    "goal": 7,
+    "next_due_date": "2026-04-20"
+  },
+  {
+    "id": 2,
+    "name": "Emma Wilson",
+    "picture": "https://i.pravatar.cc/150?u=2",
+    "email": "emma.w@gmail.com",
+    "days_since_contact": 15,
+    "status": "overdue",
+    "tags": ["family", "travel"],
+    "bio": "Travel enthusiast. We shared a great time in Sylhet.",
+    "goal": 10,
+    "next_due_date": "2026-04-10"
+  },
+  {
+    "id": 3,
+    "name": "Lisa Nakamura",
+    "picture": "https://i.pravatar.cc/150?u=3",
+    "email": "lisa.n@design.com",
+    "days_since_contact": 2,
+    "status": "on-track",
+    "tags": ["hobby", "design"],
+    "bio": "Creative designer. Loves talking about UI systems.",
+    "goal": 14,
+    "next_due_date": "2026-04-29"
+  },
+  {
+    "id": 4,
+    "name": "James Wright",
+    "picture": "https://i.pravatar.cc/150?u=4",
+    "email": "james.w@outlook.com",
+    "days_since_contact": 8,
+    "status": "almost due",
+    "tags": ["hobby", "travel"],
+    "bio": "Photography expert and a great companion for tours.",
+    "goal": 12,
+    "next_due_date": "2026-04-22"
+  }
+]
